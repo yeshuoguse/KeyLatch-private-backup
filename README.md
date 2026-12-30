@@ -2,7 +2,7 @@
 
 键鼠助手是 Windows 免安装工具，可设置按键保持和连点，录制键鼠操作，并把重复操作保存为可编辑的宏。
 
-[下载 v2.9.1](https://github.com/yeshuoguse/KeyLatch/releases/tag/v2.9.1) · [完整使用说明](./使用说明.txt)
+[下载 v2.9.1](https://github.com/yeshuoguse/KeyLatch-private-backup/releases/download/v2.9.1/KeyLatch-v2.9.1-portable.zip) · [完整使用说明](./使用说明.txt)
 
 ## 快速上手
 
