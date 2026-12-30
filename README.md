@@ -1,28 +1,20 @@
-# 键鼠助手 v2.9.1
+# 键鼠助手 / KeyLatch
 
-键鼠助手是 Windows 免安装工具，可设置按键保持和连点，录制键鼠操作，并把重复操作保存为可编辑的宏。
+Windows 免安装键鼠工具，支持按住、连点、宏、录制与回放。
 
-[下载 v2.9.1](https://github.com/yeshuoguse/KeyLatch-private-backup/releases/download/v2.9.1/KeyLatch-v2.9.1-portable.zip) · [完整使用说明](./使用说明.txt)
+[下载 v3.0.2](https://github.com/yeshuoguse/KeyLatch-private-backup/releases/download/v3.0.2/KeyLatch-v3.0.2-portable.zip) · [发布说明](https://github.com/yeshuoguse/KeyLatch-private-backup/releases/tag/v3.0.2) · [三语快速开始](./开始使用.txt) · [中文使用说明](./使用说明.txt)
 
-## 快速上手
+1. 将 ZIP 完整解压到一个有写入权限的新文件夹，运行 `键鼠助手.exe`。
+2. 在启动页点击「新建方案」。全新解压时方案列表为空，发布包没有附带个人方案、录制或运行历史。
+3. 在启动页或主界面打开「设置 → 界面语言」，选择简体中文、English 或 Русский 后保存。
+4. 默认紧急停止键为 F12。升级前备份旧目录，再按需复制自己的方案和录制。
 
-1. 在发布页的 **Assets** 下载 `KeyLatch-v2.9.1-portable.zip`，完整解压到有写入权限的文件夹。
-2. 双击 `键鼠助手.exe`，选择方案后进入主界面。第一次可以选择「默认方案」。
-3. 在「录制」里用空白记事本录一段简单操作，按默认的 **F12** 结束。回到「宏」试放一轮。运行中也可按 **F12** 或点「紧急停止」。
+## English
 
-已在 Windows 11（内部版本 22621）和 .NET Framework 4.8.1 上通过解压启动检查。Windows 10 和最低 .NET Framework 版本待验证。使用文字识别时，需要本机 Windows 有对应的 OCR 语言。方案和录制保存在程序所在文件夹。升级时请先在旧版暂停已启用的预约，确认保存后再退出并备份原目录。
+KeyLatch is a portable Windows tool for key hold, auto-click, macros, and recording. Extract the ZIP, open `键鼠助手.exe`, and choose English in Settings → Interface language. Create a profile to get started.
 
-![键鼠助手 v2.9.1 的宏编辑与回放界面](./主界面.png)
+## Русский
 
-## v2.9.1 修复
+KeyLatch — портативная программа для Windows с удержанием клавиш, автокликом, макросами и записью действий. Распакуйте ZIP, запустите `键鼠助手.exe` и выберите русский в разделе «Настройки → Язык интерфейса». Для начала создайте профиль.
 
-- 保护被其他宏引用的子宏，提示调用方和步骤。
-- 运行历史达到容量时清理最旧的记录，让新记录继续保存。
-- 有启用的预约时，待命状态也可以用「紧急停止」暂停预约。
-
-v2.9.1 原验收通过 19 套检查。真实桌面验收使用单屏 144 DPI。实体 F12、不同缩放的跨屏操作、不同权限窗口和独占全屏仍待实测。
-
-## 反馈与授权
-
-- 报错或建议请到 [Issues（问题反馈）](https://github.com/yeshuoguse/KeyLatch/issues) 提交。请附软件版本、Windows 版本、复现步骤、实际结果和预期结果。截图或日志请先隐藏个人信息。
-- 本版免费供个人非商业使用。单位内部试用、商业使用和重新分发须事先取得书面授权，完整范围见包内《软件使用条款》。授权咨询请发邮件至 <639629106@qq.com>。
+反馈请使用 [GitHub Issues](https://github.com/yeshuoguse/KeyLatch-private-backup/issues)。发布包内附软件使用条款。
